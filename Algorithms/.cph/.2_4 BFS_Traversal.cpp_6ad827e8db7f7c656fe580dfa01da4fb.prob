@@ -1,0 +1,1 @@
+{"name":"Local: 2_4 BFS_Traversal","url":"g:\\Phytron\\phitron\\Algorithms\\2_4 BFS_Traversal.cpp","tests":[{"id":1798297414775,"input":"7 7\n0 1\n1 3\n1 4\n3 2\n4 6\n3 5\n4 5\n","output":"0 1 3 4 2 5 6"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"g:\\Phytron\\phitron\\Algorithms\\2_4 BFS_Traversal.cpp","group":"local","local":true}
